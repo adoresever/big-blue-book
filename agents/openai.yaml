@@ -1,0 +1,4 @@
+interface:
+  display_name: "大蓝书"
+  short_description: "用于分析中文互联网性别反讽、散帅亚文化与话语模式研究"
+  default_prompt: "Use $big-blue-book to analyze this Chinese internet gender-discourse meme as humanities and social-science material."
